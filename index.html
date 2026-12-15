@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="nova-build" content="2026-12-15.1">
+  <title>Nova OS 🍯</title>
+  <link rel="stylesheet" href="style.css?v=2026-12-15.1">
+</head>
+<body>
+
+  <div id="startup">
+    <div class="startup-honey">🍯</div>
+    <h1>Welcome to Nova OS</h1>
+    <p>A little bit of honey makes everything better.</p>
+    <div class="loading-bar"><span></span></div>
+  </div>
+
+  <main id="desktop">
+    <div class="desktop-top">
+      <div class="desktop-brand">🍯 Nova OS</div>
+      <div id="desktop-date"></div>
+    </div>
+
+    <div class="desktop-icons">
+      <button class="desktop-icon" data-app="files">
+        <span>📁</span><small>My Files</small>
+      </button>
+      <button class="desktop-icon" data-app="notes">
+        <span>📝</span><small>Notes</small>
+      </button>
+      <button class="desktop-icon" data-app="calculator">
+        <span>🧮</span><small>Calculator</small>
+      </button>
+      <button class="desktop-icon" data-app="photos">
+        <span>🌼</span><small>Photos</small>
+      </button>
+      <button class="desktop-icon" data-app="media">
+        <span>🎵</span><small>Media</small>
+      </button>
+      <button class="desktop-icon" data-app="pdf">
+        <span>📄</span><small>PDF Viewer</small>
+      </button>
+      <button class="desktop-icon" data-app="games">
+        <span>🎮</span><small>Games</small>
+      </button>
+      <button class="desktop-icon" data-app="settings">
+        <span>⚙️</span><small>Settings</small>
+      </button>
+    </div>
+
+    <section id="window-area"></section>
+
+    <div id="start-menu" class="hidden">
+      <h2>🍯 Nova Menu</h2>
+      <p class="menu-subtitle">Welcome to your cozy desktop!</p>
+      <div class="menu-apps">
+        <button data-app="files">📁 My Files</button>
+        <button data-app="notes">📝 Notes</button>
+        <button data-app="calculator">🧮 Calculator</button>
+        <button data-app="photos">🌼 Photos</button>
+        <button data-app="media">🎵 Media</button>
+        <button data-app="pdf">📄 PDF Viewer</button>
+        <button data-app="games">🎮 Games</button>
+        <button data-app="settings">⚙️ Settings</button>
+      </div>
+      <div class="menu-footer">Have a sweet day! 🐝</div>
+    </div>
+
+    <footer id="taskbar">
+      <button id="start-button">🍯 Start</button>
+      <div id="taskbar-apps"></div>
+      <div class="taskbar-right">
+        <span>🐝</span>
+        <span id="clock"></span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js?v=2026-12-15.1"></script>
+</body>
+</html>
